@@ -40,7 +40,7 @@ Licensed under the Apache License, Version 2.0; the text is at the end of this f
 ## Rust crates in libccic.dll
 
 `libccic.dll`, in `com.contactci.unity`, is Contact CI's Core library from
-Contact-Control-Interfaces/host-runtime v3.1.0-rc.1. These crates are compiled into it.
+Contact-Control-Interfaces/host-runtime v3.1.0. These crates are compiled into it.
 
 ### prost
 
